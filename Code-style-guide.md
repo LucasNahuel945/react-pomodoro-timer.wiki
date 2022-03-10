@@ -1,1 +1,0 @@
-# Style guide for developer
